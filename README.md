@@ -10,7 +10,9 @@ An infinite canvas for collecting ideas, built with React 19, TypeScript and Rea
 - Save and load the board as JSON
 - Minimap, zoom and pan
 
-Link previews are fetched through the public `api.allorigins.win` proxy.
+Link previews are fetched through the public `api.allorigins.win` proxy. It receives the full link URL, including query parameters and fragments, so don't add links that contain private tokens.
+
+**Known limitation:** edits made inside text and sticky-note nodes are not included in the JSON export and are lost on reload.
 
 ## Shortcuts
 
@@ -21,6 +23,8 @@ Link previews are fetched through the public `api.allorigins.win` proxy.
 | Ctrl+O | Import board from JSON |
 
 ## Run locally
+
+Requires Node.js 20.19+ or 22.12+.
 
 ```bash
 npm install
